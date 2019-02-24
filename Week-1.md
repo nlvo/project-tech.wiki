@@ -1,3 +1,7 @@
+## Table of contents
+* [Competitor analysis](https://github.com/nlvo/project-tech/wiki/Week-1#competitor-analysis)
+* [Branding research](https://github.com/nlvo/project-tech/wiki/Week-1#research)
+
 ## Competitor analysis
 After going through the list below, I came up with a list of 8 datingsites who either have a unique concept or look reliable/up to date.
 
@@ -16,7 +20,7 @@ you’ve crossed paths with
 8. [Veganific.com](veganific.com)
 	* Unique concept, find a partner based on your preference.
 
-### Research datingsites
+### Datingsites
 * Ourtime.nl
 * Pepper.nl
 * Zoosk.com
@@ -34,21 +38,21 @@ you’ve crossed paths with
 * Okcupid.com
 * Relatie.elitedating.nl
 
-## User intentions
+### User intentions
 Looking for
 * a date
 * a serious relationship
 * singles with the same values/preferences
 * people to meet in their area
 
-## User search
+### User search
 * Male/female
 * Bachelor degree 
 * Vegan
 * Single parents
 * 50+
 
-## User actions
+### User actions
 * Login/register
 * Search/filter
 * Chat
@@ -58,7 +62,7 @@ Looking for
 * Profile
 	* create/edit/delete
 
-## Define playful user interactions
+### Define playful user interactions
 * Simple question cards
 * Swipen
 * Introduction games
@@ -81,3 +85,8 @@ A lot of times I’ve found little to no information on their website, just a ni
 Okcupid especially stood out to me because of their unique concept and their style. Also just the perfect amount of information for the user to go through and enough illustrations to explain the concept.
 
 Some of the website actually had some unique points which I’ve mentioned above. But unfortunately their website looked outdated or some even looked the same with another skin (template).
+
+---
+## Research
+### Moodboard
+![image](https://user-images.githubusercontent.com/8554238/53302122-342c2b00-385b-11e9-8b8a-1ab3ee599b28.png)
