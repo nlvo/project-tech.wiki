@@ -56,3 +56,23 @@ Woodman, M. (2017, 18 april). Digital Dating: Where Do Key Audience Segments Dat
 * Device getting infected with malware, spyware etc.
 * Meeting someone with bad intentions
 * Data being stolen/leaked
+
+## Job stories
+
+1. **When** I’m searching for a partner **I want to** be able fill in some details/my personal information **so that** others can get to know me
+
+1. **When** I find someone with the same interesses as me **I want to** be able to reach out to them **so I can** let them know I’m interested
+
+1. **When** I’m searching for a partner **I want to**  be able to narrow down the results **so I can** find someone who has the same interesses as me.
+---
+1. **When** I find someone who I’m interested in **I want to** be able to start a conversation **so I can** get to know them better
+
+1. **When** I find someone I’m interested in **I want to** be able to see more information about them  **so I can** decide whether I want to reach out to them or not
+
+1. **When** I’m searching for a partner **I want to** be able fill in my preferences **so I can** find a partner who matches with me
+
+1. **When** someone reached out to me **I want to** be able to get a notification **so I can** find out that they are interested in me
+
+1. **When** I get a notification **I want to** be able to see whether they match my preferences or not **so I can** find out if we have any similarities or not
+
+1. **When** I get a notification **I want to** be able to see a short description **so I can** find out if we have any similarities or not
